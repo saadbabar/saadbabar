@@ -39,24 +39,18 @@ I enjoy building systems at the intersection of **infrastructure, AI, and user-f
 ## 💼 Experience
 
 ### **Criteo — SWE Intern → Part-time SWE**
-- Built **UI components** and **backend services** in Angular + .NET  
-- Designed **Playwright E2E tests** in TypeScript, strengthening CI/CD  
-- Extended forecasting platform to Auction campaigns (Onsite Display)  
-- Delivered 35+ JIRA tickets in Agile sprints  
 
 ### **Noblis — AI Intern (Autonomous Systems)**
-- Built **PyTorch image generation pipeline** simulating 100+ edge cases  
-- Developed **Python microservice** to process YOLOv8 outputs + generate Excel reports (cut reporting time 85%)  
-- Prototyped **reinforcement learning** for human-in-the-loop image generation (CLIP similarity as reward)  
-- Explored **Stable Diffusion** + **OpenAI DALL·E** for generative vision tasks  
+
 
 ---
 
 ## 🚀 Projects
 
-- **Instagram Clone** — Full-stack app (Flask + React + SQLite + AWS) with CRUD features for posts, comments, likes  
-- **Concurrent File Downloader** — C++ multi-threaded downloader (2–3x faster than Chrome) with CLI thread control  
-- **Stock Sentiment Analysis** — NLP system in Python/Django analyzing 1000+ Reddit posts w/ 85% ticker extraction accuracy  
+- **Instagram Clone** 
+- **Concurrent File Downloader** 
+- **Stock Sentiment Analysis**
+- **Check out more of my repos**
 
 ---
 
